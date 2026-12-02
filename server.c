@@ -10,7 +10,7 @@
 #include <sys/stat.h>
 #include <sys/socket.h>
 #include <netinet/in.h>
-#define PORT 8080
+#define PORT 8081
 #define BUFFER_SIZE 8192
 
 /* 指定されたデータをすべて送信する */
